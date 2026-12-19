@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- anello del punteggio -->
+    <path android:strokeColor="#2B3644" android:strokeWidth="7"
+        android:pathData="M54,30a24,24 0 1,1 0,48a24,24 0 1,1 0,-48" />
+    <path android:strokeColor="#2EC4B6" android:strokeWidth="7" android:strokeLineCap="round"
+        android:pathData="M54,30a24,24 0 1,1 -22.8,16.6" />
+    <!-- fulmine -->
+    <path android:fillColor="#ECEFF4"
+        android:pathData="M57,39l-11,17h8l-3,13l11,-17h-8z" />
+</vector>

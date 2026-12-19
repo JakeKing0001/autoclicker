@@ -1,5 +1,9 @@
 # Autoclicker per Yarn Loop
 
+> **Nuovo: [Ottimizza Telefono](ottimizzatore/README.md)** – app Android per liberare spazio, trovare le app
+> inutili, velocizzare le animazioni e controllare la batteria. Scarica
+> [`apk/OttimizzaTelefono.apk`](apk/OttimizzaTelefono.apk).
+
 Bot che gioca da solo a **Yarn Loop** su Android. Non tocca a caso: ad ogni turno fa uno
 screenshot del telefono, capisce la situazione e tocca il rocchetto giusto.
 

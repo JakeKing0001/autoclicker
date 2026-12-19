@@ -9,3 +9,7 @@ android/app/build/
 android/local.properties
 logs/
 platform-tools/
+ottimizzatore/.gradle/
+ottimizzatore/build/
+ottimizzatore/app/build/
+ottimizzatore/local.properties

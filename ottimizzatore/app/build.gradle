@@ -1,0 +1,38 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.ottimizza.telefono"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.ottimizza.telefono"
+        minSdk 26          // Android 8: statistiche di spazio delle app
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+    }
+
+    // Chiave fissa nel repository, cosi' le nuove versioni si installano sopra le vecchie
+    signingConfigs {
+        shared {
+            storeFile file("ottimizza.keystore")
+            storePassword "android"
+            keyAlias "ottimizza"
+            keyPassword "android"
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.shared
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
